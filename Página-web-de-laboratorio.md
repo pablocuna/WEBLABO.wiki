@@ -21,5 +21,10 @@ La programación es orientada a objetos. Cada etapa contempla un análisis para 
 ###  - Herramientas: PHP, javascript, sql server, CSS, Bootstrap, NetBeans, Microsoft SQL Server Managment .
 
 ## - Página de descarga del template Bootstrap: https://www.themezy.com/free-website-templates/121-science-lab-free-responsive-website-template
+
+## Desarrollo
+
+### Conección con BD
+Se realizó investigación para hacer la conección entre PHP y SQL Server. Hubo necesidad de instalar drivers de SQL Server para PHP, y cambiar la sintaxis del PDO de MySQL para SQL Server. La conección se realiza atravéz de un puerto específico. En el futuro se utilizará una conección VPN.
  
  
