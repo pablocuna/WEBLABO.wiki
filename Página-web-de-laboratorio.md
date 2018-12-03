@@ -1,11 +1,11 @@
 
-# Objetivo:
+# # Objetivo:
 Desarrollar una página web para un laboratorio de Anatomía Patológica y Citologia de la ciudad de Rivera-Uruguai.
 
-# Justificación:
+## # Justificación:
 Actualmente dicha institución no tiene página web y sería un recurso que facilitaría el acceso a los diferentes usuarios a información de interés que allí se genera. 
 
-# Métodos y herramientas
+## # Métodos y herramientas
 - Selección del tema
 - Levantamiento de requisitos
 - Estudio de la base de datos
@@ -18,6 +18,8 @@ Actualmente dicha institución no tiene página web y sería un recurso que faci
 - Presentación del resultado final.
 La programación es orientada a objetos. Cada etapa contempla un análisis para posibles correcciones y retroalimentación.
 
-- Herramientas: PHP, javascript, sql server, CSS, Bootstrap.
+###  - Herramientas: PHP, javascript, sql server, CSS, Bootstrap, NetBeans, Microsoft SQL Server Managment .
+
+## - Página de descarga del template Bootstrap: https://www.themezy.com/free-website-templates/121-science-lab-free-responsive-website-template
  
  
